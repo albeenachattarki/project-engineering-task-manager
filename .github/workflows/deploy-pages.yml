@@ -1,0 +1,54 @@
+name: Deploy task-manager builds
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build vibe version
+        working-directory: Milestone 01/challenge 1.9/vibe-version
+        run: npm install --no-audit --no-fund && npm run build
+      - name: Build pair version
+        working-directory: Milestone 01/challenge 1.9/pair-version
+        run: npm install --no-audit --no-fund && npm run build
+      - name: Assemble site
+        run: |
+          mkdir -p site/vibe-version site/pair-version
+          cp -r "Milestone 01/challenge 1.9/vibe-version/dist/." site/vibe-version/
+          cp -r "Milestone 01/challenge 1.9/pair-version/dist/." site/pair-version/
+          printf '<!doctype html><meta http-equiv="refresh" content="0; url=vibe-version/">' > site/index.html
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
