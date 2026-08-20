@@ -4,10 +4,10 @@ This challenge builds the same task manager twice so the workflows can be compar
 
 ## Live Deployments
 
-The applications are published from the repository's GitHub Pages site:
+The applications are available as public preview deployments for review:
 
-- **Vibe version:** https://albeenachattarki.github.io/project-engineering-task-manager/vibe-version/
-- **Pair version:** https://albeenachattarki.github.io/project-engineering-task-manager/pair-version/
+- **Vibe version:** https://4173-i9lzltfqav3z536l5ado9-d46286e7.sg1.manus.computer
+- **Pair version:** https://4174-i9lzltfqav3z536l5ado9-d46286e7.sg1.manus.computer
 
 ## Build Evidence
 

@@ -7,8 +7,8 @@
 
 ### Live URLs
 
-- Vibe: https://albeenachattarki.github.io/project-engineering-task-manager/vibe-version/
-- Pair: https://albeenachattarki.github.io/project-engineering-task-manager/pair-version/
+- Vibe: https://4173-i9lzltfqav3z536l5ado9-d46286e7.sg1.manus.computer
+- Pair: https://4174-i9lzltfqav3z536l5ado9-d46286e7.sg1.manus.computer
 
 ### Key observation
 
