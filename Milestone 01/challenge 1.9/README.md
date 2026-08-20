@@ -42,4 +42,4 @@ Both versions were installed and built with `npm run build`. The generated produ
 ## Submission
 
 - **Pull request:** Added after the public repository is created and the completed work is pushed.
-- **Video demonstration:** Added after the 2–3 minute browser demonstration is recorded and uploaded to Google Drive with anyone-with-the-link viewer access.
+- **Video demonstration:** https://drive.google.com/file/d/1MXCTrQFvOjOlM2Zo5SHGkrwb8wH5bRTZ/view?usp=drivesdk (Google Drive permission verified as anyone with the link / viewer).

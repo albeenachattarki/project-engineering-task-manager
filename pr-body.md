@@ -13,3 +13,7 @@
 ### Key observation
 
 The Vibe build reached a polished first render quickly, while the Pair build made state transitions and component responsibilities easier to explain and edit.
+
+### Demonstration video
+
+https://drive.google.com/file/d/1MXCTrQFvOjOlM2Zo5SHGkrwb8wH5bRTZ/view?usp=drivesdk (anyone with the link can view)
